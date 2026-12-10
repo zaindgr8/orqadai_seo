@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 888 166" role="img" aria-label="Orqad Rank">
+<circle cx="73" cy="73" r="66" fill="#5AB8FF"/>
+<rect x="46" y="50" width="15" height="28" rx="7.5" fill="#1B1A2E"/>
+<rect x="82" y="50" width="15" height="28" rx="7.5" fill="#1B1A2E"/>
+<path d="M48 96 Q73 117 98 96" stroke="#1B1A2E" stroke-width="10" fill="none" stroke-linecap="round"/>
+<circle cx="146" cy="140" r="17" fill="#5B3DF5"/>
+<text x="178" y="108" font-family="'Plus Jakarta Sans',sans-serif" font-size="92" font-weight="800" letter-spacing="-3" fill="#1B1A2E">orqad</text>
+<rect x="470" y="28" width="74" height="44" rx="22" fill="#5B3DF5"/>
+<text x="507" y="60" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">AI</text>
+<rect x="556" y="28" width="132" height="44" rx="22" fill="#5AB8FF"/>
+<text x="622" y="60" text-anchor="middle" font-family="'Plus Jakarta Sans',sans-serif" font-size="28" font-weight="800" fill="#1B1A2E">RANK</text>
+</svg>
