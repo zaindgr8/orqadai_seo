@@ -156,7 +156,7 @@ Run the app offline in hosted mode:
 ```sh
 AUTH_MODE=hosted BETTER_AUTH_URL=http://localhost:3001 BETTER_AUTH_SECRET=any-32-or-more-characters-will-do \
 GOOGLE_CLIENT_ID=placeholder GOOGLE_CLIENT_SECRET=placeholder BYPASS_EMAIL_VERIFICATION=true \
-CLOUDFLARE_INCLUDE_PROCESS_ENV=true OPENSEO_TELEMETRY_DISABLED=1 VITE_SHOW_DEVTOOLS=false \
+CLOUDFLARE_INCLUDE_PROCESS_ENV=true OPENSEO_TELEMETRY_DISABLED=1 \
   bash -c 'pnpm run db:migrate:local && pnpm exec vite preview --port 3001 --host localhost'
 ```
 

@@ -4,7 +4,6 @@ import { loadEnv } from "vite";
 import viteReact from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 import { cloudflare } from "@cloudflare/vite-plugin";
-import { devtools } from "@tanstack/devtools-vite";
 import { createRequire } from "node:module";
 import { dirname, join } from "node:path";
 import { leanWorkerBundle } from "./vite-plugin-lean-worker-bundle.ts";
@@ -55,7 +54,6 @@ export default defineConfig(
       : env.PORT
         ? Number(env.PORT)
         : 3001;
-    const showDevtools = env.VITE_SHOW_DEVTOOLS !== "false";
     const allowedHosts = [
       env.ALLOWED_HOST,
       env.BETTER_AUTH_URL ? new URL(env.BETTER_AUTH_URL).hostname : undefined,
@@ -141,14 +139,6 @@ export default defineConfig(
       plugins: [
         mcpWidgets(),
         leanWorkerBundle(),
-        showDevtools
-          ? devtools({
-              consolePiping: {
-                enabled: true,
-                levels: ["log", "warn", "error", "info", "debug"],
-              },
-            })
-          : null,
         everyApp
           ? (await import("./vite-plugin-every-app.ts")).everyAppCloudflare({
               mode,
