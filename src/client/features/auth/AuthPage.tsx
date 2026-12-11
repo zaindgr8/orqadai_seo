@@ -183,11 +183,12 @@ function ChatGptLogo() {
   );
 }
 
-/** The Orqad Rank mark and name, the same on every page outside the app. */
+/** The Orqad Rank lockup and tagline, the same on every page outside the app. */
 export function BrandLockup() {
   return (
-    <div className="o-brand">
+    <div className="o-brand o-brand-stack">
       <Wordmark />
+      <p className="o-brand-tagline">Be seen. Be found. Be chosen.</p>
     </div>
   );
 }

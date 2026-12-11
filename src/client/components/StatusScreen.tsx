@@ -23,7 +23,7 @@ export function StatusScreen({
   footer,
   size = "md",
 }: {
-  /** Show the OpenSEO logo, for screens outside the app shell. */
+  /** Show the Orqad Rank logo, for screens outside the app shell. */
   logo?: boolean;
   title?: ReactNode;
   description?: ReactNode;
@@ -46,7 +46,7 @@ export function StatusScreen({
           WIDTHS[size],
         )}
       >
-        {logo ? <Wordmark className="h-6" /> : null}
+        {logo ? <Wordmark className="h-11" /> : null}
         {title ? (
           <h1 className="text-center text-xl font-semibold">{title}</h1>
         ) : null}

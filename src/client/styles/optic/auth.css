@@ -35,12 +35,25 @@
   align-items: center;
   justify-content: center;
 }
+/* The Orqad lockup carries two small pills, so it needs height to stay
+   legible: 44px on the account pages, 30px in the sidebar. */
 .o-brand .o-wordmark {
-  height: var(--o-brand-h, 24px);
+  height: var(--o-brand-h, 44px);
+}
+.o-brand-stack {
+  flex-direction: column;
+  gap: 12px;
+}
+.o-brand-tagline {
+  margin: 0;
+  color: var(--o-ink-2);
+  font-size: var(--o-t-md);
+  font-weight: 700;
+  letter-spacing: -0.01em;
 }
 /* The sidebar's lockup: left-aligned and smaller. */
 .o-brand.o-brand-sm {
-  --o-brand-h: 16px;
+  --o-brand-h: 30px;
   justify-content: flex-start;
 }
 .o-auth-shell-in {
@@ -71,7 +84,8 @@
 .o-auth-panel .o-auth-title {
   font-size: var(--o-t-xl);
   line-height: 32px;
-  letter-spacing: -0.02em;
+  font-weight: 800;
+  letter-spacing: -0.035em;
 }
 .o-auth-panel .o-auth-helper {
   margin-top: 8px;
@@ -540,7 +554,7 @@
   width: 16px;
   height: 16px;
 }
-/* The agents OpenSEO works with, set as one wrapping sentence. */
+/* The agents Orqad Rank works with, set as one wrapping sentence. */
 .o-agent-list {
   margin-top: 12px;
   color: var(--o-ink-2);

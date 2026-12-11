@@ -7,39 +7,26 @@
    remapped below so shared popovers, menus and dialogs match the glass. */
 
 @font-face {
-  font-family: "Instrument Sans";
+  font-family: "Plus Jakarta Sans";
   font-style: normal;
-  font-weight: 400 700;
+  font-weight: 200 800;
   font-display: swap;
-  src: url("/fonts/instrument-sans-latin.woff2") format("woff2");
+  src: url("/fonts/plus-jakarta-sans-latin.woff2") format("woff2");
   unicode-range:
     U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
     U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
     U+2215, U+FEFF, U+FFFD;
 }
 @font-face {
-  font-family: "Instrument Sans";
+  font-family: "Plus Jakarta Sans";
   font-style: normal;
-  font-weight: 400 700;
+  font-weight: 200 800;
   font-display: swap;
-  src: url("/fonts/instrument-sans-latin-ext.woff2") format("woff2");
+  src: url("/fonts/plus-jakarta-sans-latin-ext.woff2") format("woff2");
   unicode-range:
     U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
     U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
-    U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* The full stop again, on its own. Instrument Sans kerns "e." and "o." so
-   tightly that domains read as one word ("openseoso"); a character served by
-   a separate face starts a new shaping run, so no kerning pair can reach it,
-   and every other pair (To, AV, Wa) keeps its kerning. Declared last so it
-   wins for U+002E. */
-@font-face {
-  font-family: "Instrument Sans";
-  font-style: normal;
-  font-weight: 400 700;
-  font-display: swap;
-  src: url("/fonts/instrument-sans-latin.woff2") format("woff2");
-  unicode-range: U+002E;
+    U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
 /* ═══════════════ Tokens ═══════════════ */
@@ -90,81 +77,82 @@
   /* Canvas: the page's own surface, one step up from the ground and inset
      from it, so the sidebar ends where the canvas begins. */
   --o-canvas: light-dark(#FFF9F1, #211f38);
-  --o-canvas-edge: light-dark(rgba(20, 36, 52, 0.1), rgba(255, 255, 255, 0.07));
+  --o-canvas-edge: light-dark(rgba(27, 26, 46, 0.1), rgba(255, 255, 255, 0.07));
 
   /* Faces, low to high: slab < raised < bar < float. Panels (the slab) are
      flat: one step up from the canvas and a hairline, no sheen or shadow.
      Only things that float over the page keep the glass and its shadow. */
   --o-slab: light-dark(#ffffff, rgba(255, 255, 255, 0.032));
-  --o-slab-edge: light-dark(rgba(20, 36, 52, 0.1), rgba(255, 255, 255, 0.06));
+  --o-slab-edge: light-dark(rgba(27, 26, 46, 0.1), rgba(255, 255, 255, 0.06));
   --o-raised: light-dark(rgba(255, 255, 255, 0.74), rgba(255, 255, 255, 0.06));
   --o-raised-hover: light-dark(
     rgba(255, 255, 255, 0.95),
     rgba(255, 255, 255, 0.09)
   );
-  --o-bar-face: light-dark(rgba(255, 255, 255, 0.58), rgba(44, 56, 70, 0.56));
-  --o-bar-clear: light-dark(rgba(255, 255, 255, 0.2), rgba(44, 56, 70, 0.22));
-  --o-float-face: light-dark(rgba(255, 255, 255, 0.86), rgba(42, 52, 64, 0.9));
+  --o-bar-face: light-dark(rgba(255, 255, 255, 0.58), rgba(41, 40, 66, 0.56));
+  --o-bar-clear: light-dark(rgba(255, 255, 255, 0.2), rgba(41, 40, 66, 0.22));
+  --o-float-face: light-dark(rgba(255, 255, 255, 0.86), rgba(36, 35, 59, 0.92));
   --o-float-clear: light-dark(
     rgba(255, 255, 255, 0.22),
-    rgba(42, 52, 64, 0.26)
+    rgba(36, 35, 59, 0.26)
   );
   --o-lz-face: light-dark(
     rgba(255, 255, 255, 0.62),
     rgba(255, 255, 255, 0.085)
   );
   /* The panel's face as an opaque colour, for layers that must hide what scrolls under them. */
-  --o-slab-solid: light-dark(#f1f4f7, #192028);
-  --o-well: light-dark(rgba(16, 32, 48, 0.055), rgba(0, 0, 0, 0.24));
-  --o-well-shade: light-dark(rgba(16, 32, 48, 0.12), rgba(0, 0, 0, 0.45));
+  --o-slab-solid: light-dark(#ffffff, #26243c);
+  --o-well: light-dark(rgba(27, 26, 46, 0.055), rgba(0, 0, 0, 0.24));
+  --o-well-shade: light-dark(rgba(27, 26, 46, 0.12), rgba(0, 0, 0, 0.45));
   --o-well-lip: light-dark(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.05));
-  --o-scrim: light-dark(rgba(214, 224, 234, 0.45), rgba(2, 5, 9, 0.55));
+  --o-scrim: light-dark(rgba(27, 26, 46, 0.18), rgba(10, 9, 22, 0.6));
 
   /* Glass optics */
   --o-edge-hi: light-dark(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.16));
-  --o-edge-lo: light-dark(rgba(30, 50, 70, 0.1), rgba(0, 0, 0, 0.4));
+  --o-edge-lo: light-dark(rgba(27, 26, 46, 0.1), rgba(0, 0, 0, 0.4));
   --o-fresnel: light-dark(rgba(60, 96, 124, 0.12), rgba(160, 200, 240, 0.1));
   --o-sheen: light-dark(rgba(255, 255, 255, 0.55), rgba(190, 214, 245, 0.06));
-  --o-outline: light-dark(rgba(24, 44, 64, 0.13), rgba(0, 0, 0, 0.5));
+  --o-outline: light-dark(rgba(27, 26, 46, 0.13), rgba(0, 0, 0, 0.5));
   --o-caustic: light-dark(rgba(255, 255, 255, 0.95), rgba(120, 176, 255, 0.16));
-  --o-shade-1: light-dark(rgba(22, 40, 58, 0.14), rgba(0, 0, 0, 0.55));
-  --o-shade-2: light-dark(rgba(22, 40, 58, 0.08), rgba(0, 0, 0, 0.35));
+  --o-shade-1: light-dark(rgba(27, 26, 46, 0.14), rgba(0, 0, 0, 0.55));
+  --o-shade-2: light-dark(rgba(27, 26, 46, 0.08), rgba(0, 0, 0, 0.35));
 
   /* Lines and ink */
-  --o-line: light-dark(rgba(20, 36, 52, 0.08), rgba(255, 255, 255, 0.065));
-  --o-line-2: light-dark(rgba(20, 36, 52, 0.14), rgba(255, 255, 255, 0.11));
-  --o-ctl-edge: light-dark(rgba(20, 36, 52, 0.14), rgba(255, 255, 255, 0.09));
-  --o-box-edge: light-dark(rgba(20, 36, 52, 0.3), rgba(255, 255, 255, 0.3));
+  --o-line: light-dark(rgba(27, 26, 46, 0.08), rgba(255, 255, 255, 0.065));
+  --o-line-2: light-dark(rgba(27, 26, 46, 0.14), rgba(255, 255, 255, 0.11));
+  --o-ctl-edge: light-dark(rgba(27, 26, 46, 0.14), rgba(255, 255, 255, 0.09));
+  --o-box-edge: light-dark(rgba(27, 26, 46, 0.3), rgba(255, 255, 255, 0.3));
   --o-ink: light-dark(#1B1A2E, #FFF9F1);
   /* Secondary and tertiary text sit a visible step apart in both themes;
      both still pass 4.5:1 on panels and ground. */
-  --o-ink-2: light-dark(#3d4652, #a9b3be);
-  --o-ink-3: light-dark(#5a6370, #858f9b);
-  --o-ink-4: light-dark(#9aa2ac, #58626d);
-  --o-hover: light-dark(rgba(20, 36, 52, 0.045), rgba(255, 255, 255, 0.045));
-  --o-fill: light-dark(rgba(20, 36, 52, 0.05), rgba(255, 255, 255, 0.055));
-  --o-nav-on: light-dark(rgba(20, 36, 52, 0.075), rgba(255, 255, 255, 0.075));
-  --o-ghost: light-dark(rgba(20, 36, 52, 0.12), rgba(255, 255, 255, 0.08));
-  --o-track: light-dark(rgba(20, 36, 52, 0.09), rgba(255, 255, 255, 0.1));
+  --o-ink-2: light-dark(#55546a, #bdbbd0);
+  --o-ink-3: light-dark(#6a6980, #9896ae);
+  --o-ink-4: light-dark(#aaa8b9, #5e5c78);
+  --o-hover: light-dark(rgba(27, 26, 46, 0.045), rgba(255, 255, 255, 0.045));
+  --o-fill: light-dark(rgba(27, 26, 46, 0.05), rgba(255, 255, 255, 0.055));
+  --o-nav-on: light-dark(rgba(27, 26, 46, 0.075), rgba(255, 255, 255, 0.075));
+  --o-ghost: light-dark(rgba(27, 26, 46, 0.12), rgba(255, 255, 255, 0.08));
+  --o-track: light-dark(rgba(27, 26, 46, 0.09), rgba(255, 255, 255, 0.1));
   --o-field: light-dark(rgba(255, 255, 255, 0.7), rgba(0, 0, 0, 0.18));
 
-  /* One accent: coating blue */
+  /* Brand: Pixel Sky leads, Sky Deep carries text and links, Sky Tint fills
+     panels, Squad Violet is a small accent. Flat colour only. */
   --o-accent: light-dark(#1769AA, #5AB8FF);
-  --o-acc-hi: light-dark(#3c80ee, #4a86f0);
-  --o-acc-lo: light-dark(#124fbc, #2460d0);
-  --o-acc-edge: light-dark(rgba(6, 40, 110, 0.45), rgba(150, 196, 255, 0.3));
-  --o-acc-shadow: light-dark(rgba(16, 80, 200, 0.3), rgba(30, 100, 240, 0.4));
+  --o-acc-hi: light-dark(#1769AA, #5AB8FF);
+  --o-acc-lo: light-dark(#1769AA, #5AB8FF);
+  --o-acc-edge: transparent;
+  --o-acc-shadow: transparent;
   --o-accent-text: light-dark(#1769AA, #5AB8FF);
   --o-accent-line: light-dark(#5AB8FF, #5AB8FF);
   --o-accent-tint: light-dark(#E3F1FF, rgba(90, 184, 255, 0.16));
-  --o-sel: light-dark(rgba(26, 95, 216, 0.095), rgba(94, 154, 248, 0.12));
-  --o-sel-hover: light-dark(rgba(26, 95, 216, 0.12), rgba(94, 154, 248, 0.16));
+  --o-sel: light-dark(rgba(23, 105, 170, 0.095), rgba(90, 184, 255, 0.12));
+  --o-sel-hover: light-dark(rgba(23, 105, 170, 0.12), rgba(90, 184, 255, 0.16));
   --o-sel-rim-top: light-dark(
     rgba(255, 255, 255, 0.95),
     rgba(176, 210, 255, 0.2)
   );
   --o-sel-rim-bot: light-dark(
-    rgba(26, 95, 216, 0.16),
+    rgba(23, 105, 170, 0.16),
     rgba(176, 210, 255, 0.1)
   );
   --o-sel-end: light-dark(rgba(255, 255, 255, 0.7), rgba(190, 220, 255, 0.09));
@@ -178,8 +166,8 @@
     rgba(255, 255, 255, 0.75),
     rgba(200, 224, 255, 0.07)
   );
-  --o-checked: light-dark(rgba(26, 95, 216, 0.05), rgba(94, 154, 248, 0.06));
-  --o-focus: light-dark(#1a5fd8, #86b4ff);
+  --o-checked: light-dark(rgba(23, 105, 170, 0.05), rgba(90, 184, 255, 0.06));
+  --o-focus: light-dark(#1769AA, #5AB8FF);
 
   /* Semantic, separate from the accent */
   --o-warn: light-dark(#a65706, #f2a651);
@@ -193,9 +181,9 @@
   --o-good: var(--o-kd-1-text);
 
   /* Data */
-  --o-bar: light-dark(#7ea0e3, #2f4f86);
-  --o-bar-on: light-dark(#1a5fd8, #5e9af8);
-  --o-bar-out: light-dark(rgba(20, 36, 52, 0.12), rgba(255, 255, 255, 0.1));
+  --o-bar: light-dark(#9fd2ff, #24507a);
+  --o-bar-on: light-dark(#1769AA, #5AB8FF);
+  --o-bar-out: light-dark(rgba(27, 26, 46, 0.12), rgba(255, 255, 255, 0.1));
   --o-kd-1: light-dark(#2e9a5e, #4cc489);
   --o-kd-2: light-dark(#c99510, #e5bc45);
   --o-kd-3: light-dark(#dd6e1f, #f38c46);
@@ -207,7 +195,7 @@
   --o-intent-informational: light-dark(#0e8aa4, #45c2da);
   --o-intent-commercial: light-dark(#c27a10, #e9a43e);
   --o-intent-transactional: light-dark(#2e9a5e, #4cc489);
-  --o-intent-navigational: light-dark(#7a5bd6, #a993f5);
+  --o-intent-navigational: light-dark(#5B3DF5, #a493ff);
   --o-intent-unknown: light-dark(#9aa2ac, #58626d);
 
   /* Shared components read the shadcn variables: point them at the glass. */
@@ -217,8 +205,8 @@
   --card-foreground: var(--o-ink);
   --popover: var(--o-float-face);
   --popover-foreground: var(--o-ink);
-  --primary: var(--o-accent);
-  --primary-foreground: #fff;
+  --primary: var(--o-ink);
+  --primary-foreground: light-dark(#FFF9F1, #1B1A2E);
   --info: var(--o-info);
   --secondary: var(--o-raised);
   --secondary-foreground: var(--o-ink);
@@ -354,7 +342,7 @@
   height: var(--o-h-md);
   padding: 0 12px;
   border: 0;
-  border-radius: var(--o-r-ctl);
+  border-radius: 999px;
   font: inherit;
   font-size: var(--o-t-sm);
   font-weight: 500;
@@ -401,27 +389,17 @@
   cursor: not-allowed;
   opacity: 0.45;
 }
-/* Coated glass: a clean blue body and a hairline coating highlight. */
+/* The brand's main button: flat Ink with Cream text (Cream on Ink in dark). */
 .o-btn-primary {
-  color: #fff;
-  background: linear-gradient(
-    180deg,
-    var(--o-acc-hi),
-    var(--o-accent) 52%,
-    var(--o-acc-lo)
-  );
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.3),
-    inset 0 -1px 0 rgba(0, 16, 60, 0.24),
-    0 0 0 0.5px var(--o-acc-edge),
-    calc(var(--lx) * -1px) calc(var(--ly) * -2px) 6px -2px var(--o-acc-shadow);
-  text-shadow: 0 1px 0 rgba(0, 20, 70, 0.18);
+  color: light-dark(#FFF9F1, #1B1A2E);
+  background: light-dark(#1B1A2E, #FFF9F1);
+  font-weight: 700;
 }
 .o-btn-primary svg {
   color: currentColor;
 }
 .o-btn-primary:hover:not(:disabled) {
-  filter: brightness(1.07) saturate(1.05);
+  background: light-dark(#2e2c4a, #ffffff);
 }
 .o-btn-secondary {
   background: var(--o-raised);
@@ -1597,8 +1575,8 @@
 .o-metric .o-v {
   font-size: var(--o-t-xl);
   line-height: 32px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
+  font-weight: 800;
+  letter-spacing: -0.035em;
   font-variant-numeric: tabular-nums;
 }
 .o-metric .o-v.o-nil {
@@ -3316,8 +3294,8 @@ a.o-serp-row:focus-visible .o-ext {
 .o-page-head h1 {
   font-size: var(--o-t-xl);
   line-height: 32px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
+  font-weight: 800;
+  letter-spacing: -0.035em;
 }
 .o-page-head p {
   max-width: 720px;

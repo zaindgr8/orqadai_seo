@@ -1,4 +1,4 @@
-# Optic: OpenSEO's interface
+# Optic: Orqad Rank's interface
 
 Optic is the glass finish the whole app now wears, plus the components and
 rules that make pages feel like one product. Keyword Research
@@ -81,8 +81,14 @@ never raw colours:
 - Space: 4px scale. Gutter 24, gap between panels 16, panel padding 20, cell 12.
 - Radii: panels 14 (`--o-r-panel`), controls 9 (`--o-r-ctl`), small 6, tick 4.
   Nested radii are concentric (a 40px button inset 5px in a 50px bar).
-- Type: Instrument Sans, one scale: 12 (labels, hints), 13 (body), 15 (panel
-  titles, inputs), 20 (object titles), 24 (page titles, big numbers).
+  Buttons (`.o-btn`) are pills, per the Orqad brand.
+- Type: Plus Jakarta Sans (self-hosted in `src/public/fonts`), one scale: 12
+  (labels, hints), 13 (body), 15 (panel titles, inputs), 20 (object titles),
+  24 (page titles, big numbers). Page titles and big numbers are 800 with
+  tight tracking.
+- Brand colour: Cream ground, Ink text and the primary button (flat, no
+  gradient or shadow), Pixel Sky and Sky Deep for the accent, Sky Tint panels,
+  Squad Violet only as a small accent.
 - Ink: `--o-ink` primary, `--o-ink-2` secondary, `--o-ink-3` tertiary.
 - Surfaces: `--o-ground` (sidebar) < `--o-canvas` (the page) < `--o-slab`
   (flat panels, edged with `--o-slab-edge`). Glass faces above them:

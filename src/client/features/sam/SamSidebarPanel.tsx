@@ -44,7 +44,7 @@ function BetaNotice() {
         </button>
       </div>
       <p className="mt-1.5 text-xs text-muted-foreground">
-        For more powerful AI workflows, use the OpenSEO MCP with your own agent
+        For more powerful AI workflows, use the Orqad Rank MCP with your own agent
         like Claude Code or Hermes.
       </p>
       <Link to="/ai" className="o-ws-link mt-1.5 inline-block">

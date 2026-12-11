@@ -71,6 +71,6 @@ describe("auditRequestHeaders", () => {
       expiresAt: null,
     });
 
-    expect(headers).toEqual({ "User-Agent": "OpenSEO-Audit/1.0", ...shopify });
+    expect(headers).toEqual({ "User-Agent": "OrqadRank-Audit/1.0", ...shopify });
   });
 });

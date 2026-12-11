@@ -41,13 +41,13 @@ export const setupSteps: {
   {
     id: "mcp",
     label: "Connect your AI agent",
-    detail: "Use OpenSEO inside Claude or your favorite agent.",
+    detail: "Use Orqad Rank inside Claude or your favorite agent.",
     icon: TerminalWindowIcon,
     skipLabel: "Skip for now",
   },
   {
     id: "skills",
-    label: "Try OpenSEO skills",
+    label: "Try Orqad Rank skills",
     detail: "Give your agent repeatable SEO workflows.",
     icon: SparkleIcon,
     skipLabel: "Dismiss",

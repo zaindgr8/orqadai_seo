@@ -48,6 +48,11 @@ export const Route = createRootRoute({
         title: "Orqad Rank",
       },
       {
+        name: "description",
+        content:
+          "Orqad AI (Rank): AI-powered search visibility. Be seen. Be found. Be chosen.",
+      },
+      {
         charSet: "utf-8",
       },
       {
@@ -82,7 +87,7 @@ export const Route = createRootRoute({
         rel: "preload",
         as: "font",
         type: "font/woff2",
-        href: "/fonts/instrument-sans-latin.woff2",
+        href: "/fonts/plus-jakarta-sans-latin.woff2",
         crossOrigin: "anonymous",
       },
       {
